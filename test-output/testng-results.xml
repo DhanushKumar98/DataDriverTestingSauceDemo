@@ -2,20 +2,20 @@
 <testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-01T14:34:18 IST" name="Default suite" finished-at="2026-05-01T14:34:23 IST" duration-ms="5877">
+  <suite started-at="2026-05-01T15:08:19 IST" name="Default suite" finished-at="2026-05-01T15:08:27 IST" duration-ms="7597">
     <groups>
     </groups>
-    <test started-at="2026-05-01T14:34:18 IST" name="Default test" finished-at="2026-05-01T14:34:23 IST" duration-ms="5877">
+    <test started-at="2026-05-01T15:08:19 IST" name="Default test" finished-at="2026-05-01T15:08:27 IST" duration-ms="7597">
       <class name="com.TestNGRunner.TestNGRunner">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:18 IST" name="setUp" finished-at="2026-05-01T14:34:19 IST" duration-ms="1368" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:19 IST" name="setUp" finished-at="2026-05-01T15:08:20 IST" duration-ms="1547" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:20 IST" name="openLoginPage" finished-at="2026-05-01T14:34:21 IST" duration-ms="1361" status="PASS">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:21 IST" name="openLoginPage" finished-at="2026-05-01T15:08:23 IST" duration-ms="1386" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openLoginPage -->
-        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:21 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T14:34:21 IST" duration-ms="466" status="PASS">
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:23 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:08:23 IST" duration-ms="662" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -41,11 +41,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTest -->
-        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:21 IST" name="openLoginPage" finished-at="2026-05-01T14:34:21 IST" duration-ms="67" status="PASS">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:23 IST" name="openLoginPage" finished-at="2026-05-01T15:08:23 IST" duration-ms="82" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openLoginPage -->
-        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:21 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T14:34:22 IST" duration-ms="320" status="PASS">
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:23 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:08:24 IST" duration-ms="454" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -71,11 +71,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTest -->
-        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:22 IST" name="openLoginPage" finished-at="2026-05-01T14:34:22 IST" duration-ms="35" status="PASS">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:24 IST" name="openLoginPage" finished-at="2026-05-01T15:08:24 IST" duration-ms="39" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openLoginPage -->
-        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:22 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T14:34:22 IST" duration-ms="286" status="PASS">
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:24 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:08:24 IST" duration-ms="405" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -101,11 +101,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTest -->
-        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:22 IST" name="openLoginPage" finished-at="2026-05-01T14:34:22 IST" duration-ms="31" status="PASS">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:24 IST" name="openLoginPage" finished-at="2026-05-01T15:08:24 IST" duration-ms="51" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openLoginPage -->
-        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:22 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T14:34:22 IST" duration-ms="267" status="PASS">
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:24 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:08:25 IST" duration-ms="428" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -131,11 +131,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTest -->
-        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:22 IST" name="openLoginPage" finished-at="2026-05-01T14:34:22 IST" duration-ms="32" status="PASS">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:25 IST" name="openLoginPage" finished-at="2026-05-01T15:08:25 IST" duration-ms="50" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openLoginPage -->
-        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:22 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T14:34:23 IST" duration-ms="264" status="PASS">
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:25 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:08:25 IST" duration-ms="490" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -161,11 +161,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTest -->
-        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:23 IST" name="openLoginPage" finished-at="2026-05-01T14:34:23 IST" duration-ms="30" status="PASS">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:25 IST" name="openLoginPage" finished-at="2026-05-01T15:08:25 IST" duration-ms="55" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openLoginPage -->
-        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:23 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T14:34:23 IST" duration-ms="279" status="PASS">
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:25 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:08:26 IST" duration-ms="499" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -191,11 +191,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTest -->
-        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:23 IST" name="openLoginPage" finished-at="2026-05-01T14:34:23 IST" duration-ms="32" status="PASS">
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:26 IST" name="openLoginPage" finished-at="2026-05-01T15:08:26 IST" duration-ms="57" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openLoginPage -->
-        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:23 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T14:34:23 IST" duration-ms="280" status="PASS">
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:26 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:08:26 IST" duration-ms="452" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -221,7 +221,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.TestNGRunner.TestNGRunner@69453e37]" started-at="2026-05-01T14:34:23 IST" name="tearDown" finished-at="2026-05-01T14:34:23 IST" duration-ms="205" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.TestNGRunner.TestNGRunner@2002fc1d]" started-at="2026-05-01T15:08:26 IST" name="tearDown" finished-at="2026-05-01T15:08:27 IST" duration-ms="268" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

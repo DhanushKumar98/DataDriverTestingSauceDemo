@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-01T15:04:09 IST" name="Surefire suite" finished-at="2026-05-01T15:04:19 IST" duration-ms="9341">
+    <groups>
+    </groups>
+    <test started-at="2026-05-01T15:04:09 IST" name="Surefire test" finished-at="2026-05-01T15:04:19 IST" duration-ms="9341">
+      <class name="com.TestNGRunner.TestNGRunner">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:09 IST" name="setUp" finished-at="2026-05-01T15:04:12 IST" duration-ms="2930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:13 IST" name="openLoginPage" finished-at="2026-05-01T15:04:15 IST" duration-ms="1409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:15 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:04:15 IST" duration-ms="670" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC01]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pass]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:15 IST" name="openLoginPage" finished-at="2026-05-01T15:04:15 IST" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:15 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:04:16 IST" duration-ms="566" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC02]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Fail]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:16 IST" name="openLoginPage" finished-at="2026-05-01T15:04:16 IST" duration-ms="85" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:16 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:04:17 IST" duration-ms="398" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC03]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[problem_user]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pass]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:17 IST" name="openLoginPage" finished-at="2026-05-01T15:04:17 IST" duration-ms="44" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:17 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:04:17 IST" duration-ms="406" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC04]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[performance_glitch_user]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pass]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:17 IST" name="openLoginPage" finished-at="2026-05-01T15:04:17 IST" duration-ms="41" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:17 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:04:17 IST" duration-ms="411" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC05]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[error_user]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pass]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:17 IST" name="openLoginPage" finished-at="2026-05-01T15:04:17 IST" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:17 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:04:18 IST" duration-ms="409" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC06]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[visual_user]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pass]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="openLoginPage()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:18 IST" name="openLoginPage" finished-at="2026-05-01T15:04:18 IST" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLoginPage -->
+        <test-method signature="loginPageTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:18 IST" name="loginPageTest" data-provider="loginData" finished-at="2026-05-01T15:04:18 IST" duration-ms="422" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TC07]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Dhanush]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[SACHIN@!998]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pass]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.TestNGRunner.TestNGRunner@3daa422a]" started-at="2026-05-01T15:04:18 IST" name="tearDown" finished-at="2026-05-01T15:04:19 IST" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.TestNGRunner.TestNGRunner -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
